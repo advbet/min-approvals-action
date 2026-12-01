@@ -8,7 +8,7 @@
     "lint:fix": "biome check --fix"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
+    "@biomejs/biome": "2.6.9",
     "@types/bun": "latest"
   },
   "peerDependencies": {
@@ -17,6 +17,6 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@octokit/openapi-types": "^29.0.0"
+    "@octokit/openapi-types": "^29.0.1"
   }
 }
